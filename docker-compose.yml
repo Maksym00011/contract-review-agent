@@ -1,0 +1,23 @@
+services:
+  qdrant:
+    image: qdrant/qdrant:v1.20.4
+    volumes:
+      - qdrant:/qdrant/storage
+
+  api:
+    build: .
+    depends_on:
+      - qdrant
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:?Set ANTHROPIC_API_KEY first}
+      CR_QDRANT_URL: http://qdrant:6333
+    ports:
+      # The API has no login, so it is only reachable from this machine.
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - models:/models
+    restart: on-failure
+
+volumes:
+  qdrant:
+  models:

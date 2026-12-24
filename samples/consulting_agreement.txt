@@ -1,0 +1,46 @@
+CONSULTING SERVICES AGREEMENT
+
+This Consulting Services Agreement is made on 12 May 2025 between Halden Logistics GmbH ("Client") and Brightwater Consulting Ltd ("Consultant"). This is a fictional contract written for testing.
+
+1. ENGAGEMENT
+1.1 Consultant shall provide the warehouse process consulting services described in each statement of work signed by both parties.
+1.2 Consultant shall assign suitably qualified personnel and shall replace any person at Client's reasonable request.
+
+2. FEES AND EXPENSES
+2.1 Client shall pay the day rates set out in the applicable statement of work. The rates are fixed for the duration of that statement of work.
+2.2 Consultant shall invoice monthly in arrears. Undisputed invoices are payable within forty-five (45) days of receipt.
+2.3 Travel expenses are reimbursed at cost if Client approved them in writing beforehand.
+
+3. TERM AND TERMINATION
+3.1 This Agreement starts on the date above and continues for twelve (12) months. It does not renew automatically; any extension requires a signed amendment.
+3.2 Either party may terminate this Agreement or any statement of work for convenience on thirty (30) days' written notice.
+3.3 Either party may terminate immediately if the other commits a material breach that is not cured within twenty (20) days of written notice.
+3.4 On termination Consultant shall hand over all work in progress and return all Client materials within ten (10) days, and shall provide reasonable handover assistance.
+4. INTELLECTUAL PROPERTY
+4.1 All deliverables are owned by Client on creation. Consultant assigns to Client all intellectual property rights in the deliverables.
+4.2 Consultant retains its pre-existing materials and grants Client a perpetual, royalty-free licence to use them as part of the deliverables.
+
+5. CONFIDENTIALITY
+5.1 Each party shall keep the other's confidential information secret and use it only to perform this Agreement.
+5.2 These obligations survive for five (5) years after this Agreement ends, and for trade secrets for as long as they remain trade secrets.
+
+6. INDEMNITY
+6.1 Consultant shall indemnify Client against third-party claims that the deliverables infringe intellectual property rights.
+6.2 Each party shall indemnify the other against third-party claims for bodily injury or property damage caused by its negligence.
+
+7. LIABILITY
+7.1 Each party's total liability under this Agreement is limited to the greater of EUR 500,000 and two times the fees paid or payable in the twelve (12) months before the claim.
+7.2 Nothing in this Agreement limits liability for fraud, wilful misconduct, breach of confidentiality or the indemnities in Section 6.
+8. ASSIGNMENT AND SUBCONTRACTING
+8.1 Neither party may assign this Agreement without the other's prior written consent, which may not be unreasonably withheld. Either party may assign it to an affiliate or a successor to its business on written notice.
+8.2 Consultant remains responsible for the acts of its subcontractors.
+
+9. NON-SOLICITATION
+9.1 During the term and for six (6) months afterwards, neither party shall solicit the other's employees who worked on the services.
+
+10. GOVERNING LAW
+10.1 This Agreement is governed by German law. The courts of Hamburg have exclusive jurisdiction.
+
+11. GENERAL
+11.1 Changes to this Agreement must be in writing and signed by both parties.
+11.2 If the parties disagree about this Agreement, senior managers shall first try to resolve the matter within fifteen (15) business days.

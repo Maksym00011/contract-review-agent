@@ -1,0 +1,43 @@
+# Expected status per playbook rule. Rules where a careful reader could argue either way for
+# the consulting agreement (ip_and_data_use, price_changes) are left out on purpose.
+- contract: saas_agreement
+  our_party: Halden Logistics GmbH (Customer)
+  expected:
+    liability_cap: deviation
+    indemnity: deviation
+    auto_renewal: deviation
+    termination: deviation
+    exit: deviation
+    ip_and_data_use: deviation
+    price_changes: deviation
+    assignment: deviation
+    insurance: missing
+  # Clauses a search for each rule's playbook query should find.
+  evidence:
+    liability_cap: ["10.1", "10.2"]
+    indemnity: ["9.1", "9.2"]
+    auto_renewal: ["4.2"]
+    termination: ["5.2"]
+    exit: ["5.3"]
+    ip_and_data_use: ["7.2"]
+    price_changes: ["3.3"]
+    assignment: ["11.1"]
+- contract: consulting_agreement
+  our_party: Halden Logistics GmbH (Client)
+  expected:
+    liability_cap: compliant
+    indemnity: compliant
+    auto_renewal: compliant
+    termination: compliant
+    exit: compliant
+    assignment: compliant
+    insurance: missing
+  evidence:
+    liability_cap: ["7.1", "7.2"]
+    indemnity: ["6.1"]
+    auto_renewal: ["3.1"]
+    termination: ["3.2", "3.3"]
+    exit: ["3.4"]
+    ip_and_data_use: ["4.1"]
+    price_changes: ["2.1"]
+    assignment: ["8.1"]

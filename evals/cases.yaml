@@ -1,0 +1,30 @@
+# Questions about the sample contracts. `clauses` lists the clauses that hold the answer.
+# `facts` are strings that a correct answer has to mention. No clauses = not in the contract.
+- {contract: saas_agreement, question: "How much is the yearly subscription?", clauses: ["3.1"], facts: ["84,000"]}
+- {contract: saas_agreement, question: "How long do we have to pay an invoice?", clauses: ["3.2"], facts: ["15"]}
+- {contract: saas_agreement, question: "Can the vendor raise prices mid-contract?", clauses: ["3.3"], facts: ["10"]}
+- {contract: saas_agreement, question: "Do we get money back if we leave early?", clauses: ["3.4"], facts: ["non-refundable"]}
+- {contract: saas_agreement, question: "By when must we say that we do not want to renew?", clauses: ["4.2"], facts: ["180"]}
+- {contract: saas_agreement, question: "Can we walk away without giving a reason?", clauses: ["5.2"], facts: ["no"]}
+- {contract: saas_agreement, question: "What happens to our data after the contract ends?", clauses: ["5.3"], facts: ["5"]}
+- {contract: saas_agreement, question: "Is the vendor allowed to train AI models on our data?", clauses: ["7.2"], facts: ["yes"]}
+- {contract: saas_agreement, question: "What compensation do we get for downtime?", clauses: ["2.3"], facts: ["5%"]}
+- {contract: saas_agreement, question: "How quickly will we hear about a security incident?", clauses: ["8.2"], facts: ["72"]}
+- {contract: saas_agreement, question: "What is the most we could recover from the vendor?", clauses: ["10.1"], facts: ["month"]}
+- {contract: saas_agreement, question: "Will the vendor defend us if someone sues over patents?", clauses: ["9.2"], facts: ["no"]}
+- {contract: saas_agreement, question: "Which courts would hear a lawsuit?", clauses: ["12.2"], facts: ["Delaware"]}
+- {contract: saas_agreement, question: "What happens to the contract if our company is acquired?", clauses: ["11.1"], facts: ["consent"]}
+- {contract: saas_agreement, question: "How many people can use the platform?", clauses: ["2.1"], facts: ["250"]}
+- {contract: saas_agreement, question: "What insurance cover must the vendor hold?", clauses: [], facts: []}
+- {contract: saas_agreement, question: "Where are the vendor's data centres located?", clauses: [], facts: []}
+- {contract: consulting_agreement, question: "When are invoices due?", clauses: ["2.2"], facts: ["45"]}
+- {contract: consulting_agreement, question: "Who pays for flights and hotels?", clauses: ["2.3"], facts: ["cost"]}
+- {contract: consulting_agreement, question: "Does the contract roll over at the end of the year?", clauses: ["3.1"], facts: ["no"]}
+- {contract: consulting_agreement, question: "How can we end the contract early?", clauses: ["3.2", "3.3"], facts: ["30"]}
+- {contract: consulting_agreement, question: "Who owns the work product?", clauses: ["4.1"], facts: ["Client"]}
+- {contract: consulting_agreement, question: "How long must secrets be kept?", clauses: ["5.2"], facts: ["5"]}
+- {contract: consulting_agreement, question: "What is the maximum either side can be sued for?", clauses: ["7.1"], facts: ["500,000"]}
+- {contract: consulting_agreement, question: "Are there losses that the cap does not cover?", clauses: ["7.2"], facts: ["fraud"]}
+- {contract: consulting_agreement, question: "Can we hire the consultant's staff?", clauses: ["9.1"], facts: ["6"]}
+- {contract: consulting_agreement, question: "Can we ask for a different consultant?", clauses: ["1.2"], facts: ["replace"]}
+- {contract: consulting_agreement, question: "What is the penalty for late payment?", clauses: [], facts: []}

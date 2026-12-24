@@ -1,0 +1,63 @@
+# House positions, written from the buyer's side. Edit this file to change what is reviewed.
+rules:
+  - id: liability_cap
+    title: Limitation of liability
+    query: limitation of liability cap total liability unlimited fees paid
+    requirement: >-
+      Liability caps are mutual, and the counterparty's cap is at least 12 months of fees.
+      Our liability is never unlimited.
+    max_severity: critical
+  - id: indemnity
+    title: Indemnification
+    query: indemnify defend hold harmless third-party claims infringement
+    requirement: >-
+      The counterparty indemnifies us against third-party IP infringement claims.
+      We do not give an indemnity for matters outside our control.
+    max_severity: critical
+  - id: auto_renewal
+    title: Term and automatic renewal
+    query: term renews automatically renewal notice of non-renewal
+    requirement: >-
+      Either no automatic renewal, or renewal periods of at most 12 months with a
+      non-renewal notice of at most 90 days.
+    max_severity: high
+  - id: termination
+    title: Our right to terminate
+    query: terminate for convenience notice material breach cure
+    requirement: >-
+      We can terminate for uncured material breach, and any right to terminate for
+      convenience is available to us as well as to the counterparty.
+    max_severity: high
+  - id: exit
+    title: Exit and return of data or materials
+    query: on termination return delete data materials handover migration assistance
+    requirement: >-
+      On termination the counterparty returns our data or materials and gives reasonable
+      transition help.
+    max_severity: high
+  - id: ip_and_data_use
+    title: Ownership and use of our data and deliverables
+    query: intellectual property ownership deliverables licence to use customer data
+    requirement: >-
+      We own our data and paid-for deliverables. The counterparty may use our data only
+      to provide the services to us.
+    max_severity: critical
+  - id: price_changes
+    title: Price changes
+    query: increase fees price change notice rates fixed
+    requirement: >-
+      Prices are fixed for the current term. Increases apply only on renewal, with at least
+      60 days' notice.
+    max_severity: high
+  - id: assignment
+    title: Assignment
+    query: assign this agreement consent affiliate merger successor
+    requirement: >-
+      Assignment restrictions are mutual, and we may assign to an affiliate or successor.
+    max_severity: medium
+  - id: insurance
+    title: Insurance
+    query: insurance coverage policy professional liability certificate
+    requirement: >-
+      The counterparty maintains professional liability insurance during the term.
+    max_severity: medium

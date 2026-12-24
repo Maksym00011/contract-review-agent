@@ -1,0 +1,59 @@
+CLOUD SERVICES AGREEMENT
+
+This Cloud Services Agreement is entered into on 3 March 2025 between Northwind Analytics Inc. ("Provider") and Halden Logistics GmbH ("Customer"). This is a fictional contract written for testing.
+
+1. DEFINITIONS
+1.1 "Services" means the hosted analytics platform described in Schedule A, including any updates that Provider makes generally available.
+1.2 "Customer Data" means all data that Customer or its users submit to the Services.
+1.3 "Affiliate" means any entity that controls, is controlled by, or is under common control with a party.
+
+2. SERVICES
+2.1 Provider shall make the Services available to Customer during the Term for up to 250 named users.
+2.2 Provider shall use commercially reasonable efforts to make the Services available 99.5% of the time in each calendar month, excluding scheduled maintenance.
+2.3 If availability falls below that level, Customer's sole remedy is a service credit equal to 5% of the monthly fee for the affected month.
+
+3. FEES AND PAYMENT
+3.1 Customer shall pay an annual subscription fee of EUR 84,000, invoiced in advance.
+3.2 Invoices are due within fifteen (15) days of the invoice date. Late amounts bear interest at 1.5% per month.
+3.3 Provider may increase the fees at any time by giving Customer ten (10) days' notice by email.
+3.4 All fees are non-refundable, including where this Agreement ends before the end of a paid period.
+4. TERM AND RENEWAL
+4.1 The initial term is thirty-six (36) months from the date of this Agreement.
+4.2 At the end of the initial term this Agreement renews automatically for successive periods of twenty-four (24) months unless Customer gives written notice of non-renewal at least one hundred and eighty (180) days before the end of the then-current term.
+
+5. TERMINATION
+5.1 Either party may terminate this Agreement if the other commits a material breach and fails to cure it within thirty (30) days of written notice.
+5.2 Provider may terminate this Agreement for convenience on thirty (30) days' notice. Customer has no right to terminate for convenience.
+5.3 On termination Provider shall delete all Customer Data within five (5) days. Provider has no obligation to return Customer Data or to assist with migration.
+
+6. CONFIDENTIALITY
+6.1 Each party shall protect the other's confidential information with at least the degree of care it uses for its own, and in no event less than reasonable care.
+6.2 These obligations survive for three (3) years after this Agreement ends.
+
+7. INTELLECTUAL PROPERTY
+7.1 Provider retains all right, title and interest in the Services.
+7.2 Customer grants Provider a perpetual, irrevocable, worldwide licence to use Customer Data to develop, train and commercialise any product of Provider or its Affiliates.
+7.3 Any reports or dashboards that Provider configures for Customer are owned by Provider.
+8. DATA PROTECTION
+8.1 Each party shall comply with applicable data protection law. The parties shall sign the data processing addendum in Schedule C before any personal data is processed.
+8.2 Provider shall notify Customer of a personal data breach within seventy-two (72) hours after becoming aware of it.
+
+9. INDEMNIFICATION
+9.1 Customer shall defend, indemnify and hold harmless Provider and its Affiliates from any claim arising out of or relating to the Services, regardless of cause.
+9.2 Provider gives no indemnity of any kind, including for claims that the Services infringe third-party intellectual property rights.
+
+10. LIMITATION OF LIABILITY
+10.1 Provider's total liability arising out of this Agreement shall not exceed the fees paid by Customer in the one (1) month before the event giving rise to the claim.
+10.2 Customer's liability under this Agreement is unlimited.
+10.3 Neither party is liable for lost profits or for indirect or consequential loss, except that this exclusion does not limit Customer's obligations under Section 9.
+
+11. ASSIGNMENT
+11.1 Provider may assign this Agreement without consent. Customer may not assign this Agreement, including to an Affiliate or in connection with a merger, without Provider's prior written consent, which Provider may withhold in its sole discretion.
+
+12. GOVERNING LAW AND DISPUTES
+12.1 This Agreement is governed by the laws of the State of Delaware, without regard to conflict of laws rules.
+12.2 The state and federal courts located in Delaware have exclusive jurisdiction over any dispute.
+
+13. GENERAL
+13.1 Notices must be in writing and sent to the addresses in Schedule B.
+13.2 This Agreement, including its schedules, is the entire agreement between the parties on its subject.
