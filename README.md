@@ -164,3 +164,8 @@ Model answers are saved in `evals/results/saved`, so a run stopped by a quota ca
   split by length. CUAD was tested as plain text, so PDF layouts may add errors.
 - The default search models are English-only.
 - There is no login. Do not expose the API to a network as it is.
+- The Docker setup has not been tested yet.
+
+## License
+
+[MIT](LICENSE)
